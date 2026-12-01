@@ -31,7 +31,7 @@
 
     <main>
         <div class="container page-content">
-            {page.content.raw}
+            {page.content.resolveRootPaths(site).raw}
 
             <div class="blog-posts">
                 {#for post in site.collections.posts}

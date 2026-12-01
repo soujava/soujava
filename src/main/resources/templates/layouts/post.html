@@ -53,7 +53,7 @@
                 {/let}
 
                 <div class="post-content">
-                    {page.content.raw}
+                    {page.content.resolveRootPaths(site).raw}
                 </div>
 
                 <div style="margin-top: 3rem;">
