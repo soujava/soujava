@@ -26,5 +26,12 @@ layout: page
             <p>A força do Java no Planalto Central.</p>
             <a href="/regionais/brasilia" class="btn btn-primary">Saiba Mais</a>
         </div>
+        <div class="community-card">
+            <img src="/wp-content/uploads/2026/05/20250426_164229-1-scaled.jpg" alt="SouJava Rio de Janeiro" style="object-fit: cover;">
+            <h3>Rio de Janeiro</h3>
+            <p>Conectando entusiastas de Java na Cidade Maravilhosa.</p>
+            <a href="/regionais/rio-de-janeiro" class="btn btn-primary">Saiba Mais</a>
+        </div>
     </div>
+    <p style="margin-top: 2rem; text-align: center;"><strong>Belém</strong> — em breve.</p>
 </div>

@@ -558,3 +558,35 @@ main {
     font-size: 0.875rem;
     color: var(--text-muted);
 }
+
+.coordinators-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.coordinator-card {
+    background: var(--bg-card);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    padding: 1rem;
+    margin: 0;
+    text-align: center;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08);
+}
+
+.coordinator-card img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 0 0 0.75rem;
+}
+
+.coordinator-card figcaption {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--text-main);
+}
